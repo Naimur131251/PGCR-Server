@@ -1,0 +1,18 @@
+{
+    "dependencies": {
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.21.2",
+        "mongodb": "^6.12.0"
+    },
+    "description": "Padma College, Rajshahi — backend server (single-file Express API)",
+    "main": "index.js",
+    "name": "padma-college-server",
+    "scripts": {
+        "create-indexes": "node index.js --create-indexes",
+        "dev": "node index.js",
+        "start": "node index.js"
+    },
+    "type": "module",
+    "version": "1.0.0"
+}
