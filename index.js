@@ -26,403 +26,385 @@ const MODE = IS_DEMO ? "demo" : "mongodb";
 const BUILD_PHASE = 8;
 
 // ------------------------------------------------------------
-// Seed data (demo) — client-এর seed-এর সাথে মিলিয়ে
+// Seed data — আসল তথ্য (pgcr.edu.bd থেকে নেওয়া notice/news/নাম/ঠিকানা)।
+// যেখানে কলেজ এখনো কিছু প্রকাশ করেনি (শিক্ষক তালিকা, রুটিন, ফরম)
+// সেখানে seed খালি — ভুয়া মানুষ/তথ্য বসানো হয় না। Admin Panel থেকে
+// কলেজ কর্তৃপক্ষ আসল তথ্য যোগ করবেন।
 // ------------------------------------------------------------
-const DEMO_PLACEHOLDER = "Demo — আসল তথ্য Admin Panel থেকে বসাতে হবে";
-
 const seedSettings = {
   collegeName: "পদ্মা কলেজ, রাজশাহী",
   collegeNameEn: "Padma College, Rajshahi",
   motto: "জীবনদক্ষতাপূর্ণ শিক্ষায় শাশ্বত মানবিকতা",
-  address: DEMO_PLACEHOLDER,
-  addressEn: "Demo — set the real address from the Admin Panel",
-  phone: DEMO_PLACEHOLDER,
-  email: "Demo — আসল ইমেইল Admin Panel থেকে বসাতে হবে",
-  officeHours: DEMO_PLACEHOLDER,
+  address: "ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০",
+  addressEn: "Post: Boalia, Rajshahi-6000",
+  phone: "",
+  email: "",
+  officeHours: "",
   facebookUrl: "",
   youtubeUrl: "",
+  video1Url: "",
+  video2Url: "https://www.youtube.com/watch?v=GT9ShGE_qjg",
   mapEmbedUrl:
     "https://www.google.com/maps?q=Padma+College+Rajshahi&output=embed",
   principalName: "মোঃ আবদুল্লাহ্ হেল শাফী",
   principalNameEn: "Md. Abdullah Hel Shafi",
-  presidentName:
-    "Prof. Md. Nazrul Islam (retired), Accounting, Rajshahi University",
-  presidentNameEn:
-    "Prof. Md. Nazrul Islam (retired), Accounting, Rajshahi University",
+  presidentName: "প্রফেসর মোঃ নজরুল ইসলাম",
+  presidentNameEn: "Prof. Md. Nazrul Islam",
 };
 
 const seedNotices = [
   {
     id: "notice-hsc-admission-2026-27",
-    slug: "hsc-2026-27-session-admission-notice",
+    slug: "hsc-2026-27-admission-notice",
     title: "HSC (2026-27 Session) Admission Notice",
     titleEn: "HSC (2026-27 Session) Admission Notice",
-    category: "Admission",
+    category: "ভর্তি",
     date: "2026-09-17",
     deadline: "",
-    summary: "HSC (2026-27 Session) ভর্তি সংক্রান্ত বিজ্ঞপ্তি।",
-    summaryEn: "Admission notice for the HSC (2026-27 Session).",
-    body: "HSC (2026-27 Session) ভর্তি সংক্রান্ত বিজ্ঞপ্তি প্রকাশিত হয়েছে। বিস্তারিত তথ্যের জন্য কলেজ অফিসে যোগাযোগ করুন অথবা মূল বিজ্ঞপ্তিটি দেখুন।",
+    summary:
+      "HSC (2026-27 Session) Admission Notice — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "HSC (2026-27 Session) Admission Notice — see the notice for details.",
+    body: "HSC (2026-27 Session) Admission Notice।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
     bodyEn:
-      "The admission notice for the HSC (2026-27 Session) has been published. Please contact the college office or see the original notice for details.",
+      "HSC (2026-27 Session) Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+    downloadUrl: "/images/pgcr/notice-hsc-admission.jpeg",
+    isDemo: false,
+  },
+  {
+    id: "notice-hons-release-slip-2026",
+    slug: "hons-1st-year-2nd-release-slip-2026",
+    title: "স্নাতক (সম্মান) ১ম বর্ষের ২য় রিলিজ স্লিপের ভর্তির নোটিশ",
+    titleEn: "Honours 1st Year 2nd Release Slip Admission Notice",
+    category: "ভর্তি",
+    date: "2026-09-02",
+    deadline: "",
+    summary:
+      "স্নাতক (সম্মান) ১ম বর্ষের ২য় রিলিজ স্লিপের ভর্তির নোটিশ — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Honours 1st Year 2nd Release Slip Admission Notice — see the notice for details.",
+    body: "স্নাতক (সম্মান) ১ম বর্ষের ২য় রিলিজ স্লিপের ভর্তির নোটিশ।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    bodyEn:
+      "Honours 1st Year 2nd Release Slip Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+    downloadUrl: "/images/pgcr/notice-hons-release.jpeg",
+    isDemo: false,
+  },
+  {
+    id: "notice-hons-admission-2025-26",
+    slug: "hons-1st-year-admission-2025-26",
+    title: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৫-২০২৬ শিক্ষাবর্ষের) ভর্তির নোটিশ",
+    titleEn: "Honours 1st Year (2025-2026 Session) Admission Notice",
+    category: "ভর্তি",
+    date: "2026-05-14",
+    deadline: "",
+    summary:
+      "স্নাতক (সম্মান) ১ম বর্ষ (২০২৫-২০২৬ শিক্ষাবর্ষের) ভর্তির নোটিশ — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Honours 1st Year (2025-2026 Session) Admission Notice — see the notice for details.",
+    body: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৫-২০২৬ শিক্ষাবর্ষের) ভর্তির নোটিশ।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    bodyEn:
+      "Honours 1st Year (2025-2026 Session) Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+    downloadUrl: "/images/pgcr/notice-hons-admission.jpeg",
+    isDemo: false,
+  },
+  {
+    id: "notice-hons-release-slip-2024-25",
+    slug: "hons-1st-year-2nd-release-slip-2024-25",
+    title:
+      "স্নাতক (সম্মান) ১ম বর্ষ (২০২৪-২০২৫ শিক্ষাবর্ষের) ২য় রিলিজ স্লিপের ভর্তির নোটিশ",
+    titleEn:
+      "Honours 1st Year (2024-2025 Session) 2nd Release Slip Admission Notice",
+    category: "ভর্তি",
+    date: "2025-10-21",
+    deadline: "",
+    summary:
+      "স্নাতক (সম্মান) ১ম বর্ষ (২০২৪-২০২৫ শিক্ষাবর্ষের) ২য় রিলিজ স্লিপের ভর্তির নোটিশ — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Honours 1st Year (2024-2025 Session) 2nd Release Slip Admission Notice — see the notice for details.",
+    body: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৪-২০২৫ শিক্ষাবর্ষের) ২য় রিলিজ স্লিপের ভর্তির নোটিশ।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    bodyEn:
+      "Honours 1st Year (2024-2025 Session) 2nd Release Slip Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
     downloadUrl: "",
     isDemo: false,
   },
   {
-    id: "notice-demo-exam",
-    slug: "demo-exam-routine-notice",
-    title: "ডেমো: পরীক্ষার রুটিন প্রকাশ",
-    titleEn: "Demo: Exam Routine Published",
-    category: "Exam",
-    date: "2026-09-10",
+    id: "notice-hsc-admission-extension-2024-08",
+    slug: "hsc-admission-deadline-extended-2024-08",
+    title:
+      "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে শিক্ষার্থী ভর্তির সময়সীমা বৃদ্ধি প্রসঙ্গে",
+    titleEn:
+      "Admission Notice: HSC (2024-2025) Class XI Online Admission Deadline Extended",
+    category: "ভর্তি",
+    date: "2024-08-04",
     deadline: "",
     summary:
-      "এটি একটি ডেমো বিজ্ঞপ্তি — আসল বিজ্ঞপ্তি Admin Panel থেকে যোগ করুন।",
-    summaryEn: "This is a demo notice — add real notices from the Admin Panel.",
-    body: "এটি ডেমো তথ্য। পরীক্ষার আসল রুটিন প্রকাশ হলে Admin Panel থেকে এই বিজ্ঞপ্তি বদলে দিন।",
+      "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে শিক্ষার্থী ভর্তির সময়সীমা বৃদ্ধি প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Admission Notice: HSC (2024-2025) Class XI Online Admission Deadline Extended — see the notice for details.",
+    body: "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে শিক্ষার্থী ভর্তির সময়সীমা বৃদ্ধি প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
     bodyEn:
-      "This is demo data. Replace it from the Admin Panel when the real exam routine is published.",
+      "Admission Notice: HSC (2024-2025) Class XI Online Admission Deadline Extended.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
     downloadUrl: "",
-    isDemo: true,
+    isDemo: false,
   },
   {
-    id: "notice-demo-holiday",
-    slug: "demo-holiday-notice",
-    title: "ডেমো: ছুটির বিজ্ঞপ্তি",
-    titleEn: "Demo: Holiday Notice",
-    category: "Holiday",
-    date: "2026-09-05",
+    id: "notice-hons-2nd-year-form-2024-07-31",
+    slug: "hons-2nd-year-exam-form-fillup-2023",
+    title: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে",
+    titleEn: "Honours 2nd Year Examination 2023 Form Fill-up",
+    category: "পরীক্ষা",
+    date: "2024-07-31",
     deadline: "",
-    summary: "এটি একটি ডেমো ছুটির বিজ্ঞপ্তি।",
-    summaryEn: "This is a demo holiday notice.",
-    body: "এটি ডেমো তথ্য। আসল ছুটির বিজ্ঞপ্তি Admin Panel থেকে বসান।",
+    summary:
+      "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Honours 2nd Year Examination 2023 Form Fill-up — see the notice for details.",
+    body: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
     bodyEn:
-      "This is demo data. Set the real holiday notice from the Admin Panel.",
+      "Honours 2nd Year Examination 2023 Form Fill-up.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
     downloadUrl: "",
-    isDemo: true,
+    isDemo: false,
   },
   {
-    id: "notice-demo-result",
-    slug: "demo-result-notice",
-    title: "ডেমো: ফলাফল প্রকাশ",
-    titleEn: "Demo: Result Published",
-    category: "Result",
-    date: "2026-08-28",
+    id: "notice-hsc-admission-extension-2024-07",
+    slug: "hsc-admission-time-extended-2024-07",
+    title:
+      "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তির সময় বৃদ্ধি প্রসঙ্গে",
+    titleEn: "Admission Notice: HSC (2024-2025) Admission Time Extended",
+    category: "ভর্তি",
+    date: "2024-07-25",
     deadline: "",
-    summary: "এটি একটি ডেমো ফলাফলের বিজ্ঞপ্তি।",
-    summaryEn: "This is a demo result notice.",
-    body: "এটি ডেমো তথ্য। আসল ফলাফল প্রকাশের বিজ্ঞপ্তি Admin Panel থেকে বসান।",
+    summary:
+      "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তির সময় বৃদ্ধি প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Admission Notice: HSC (2024-2025) Admission Time Extended — see the notice for details.",
+    body: "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তির সময় বৃদ্ধি প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
     bodyEn:
-      "This is demo data. Set the real result notice from the Admin Panel.",
+      "Admission Notice: HSC (2024-2025) Admission Time Extended.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
     downloadUrl: "",
-    isDemo: true,
+    isDemo: false,
   },
   {
-    id: "notice-demo-scholarship",
-    slug: "demo-scholarship-notice",
-    title: "ডেমো: বৃত্তির আবেদন",
-    titleEn: "Demo: Scholarship Application",
-    category: "Scholarship",
-    date: "2026-08-20",
-    deadline: "2026-09-30",
-    summary: "এটি একটি ডেমো বৃত্তির বিজ্ঞপ্তি।",
-    summaryEn: "This is a demo scholarship notice.",
-    body: "এটি ডেমো তথ্য। আসল বৃত্তির বিজ্ঞপ্তি ও শেষ তারিখ Admin Panel থেকে বসান।",
-    bodyEn:
-      "This is demo data. Set the real scholarship notice and deadline from the Admin Panel.",
-    downloadUrl: "",
-    isDemo: true,
-  },
-  {
-    id: "notice-demo-general",
-    slug: "demo-general-notice",
-    title: "ডেমো: সাধারণ বিজ্ঞপ্তি",
-    titleEn: "Demo: General Notice",
-    category: "General",
-    date: "2026-08-15",
+    id: "notice-hsc-admission-details-2024",
+    slug: "hsc-admission-details-2024-25",
+    title:
+      "উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তি সংক্রান্ত বিস্তারিত তথ্য",
+    titleEn: "HSC (2024-2025) Admission Details",
+    category: "ভর্তি",
+    date: "2024-07-16",
     deadline: "",
-    summary: "এটি একটি ডেমো সাধারণ বিজ্ঞপ্তি।",
-    summaryEn: "This is a demo general notice.",
-    body: "এটি ডেমো তথ্য। আসল বিজ্ঞপ্তি Admin Panel থেকে যোগ করুন।",
-    bodyEn: "This is demo data. Add real notices from the Admin Panel.",
+    summary:
+      "উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তি সংক্রান্ত বিস্তারিত তথ্য — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "HSC (2024-2025) Admission Details — see the notice for details.",
+    body: "উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তি সংক্রান্ত বিস্তারিত তথ্য।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    bodyEn:
+      "HSC (2024-2025) Admission Details.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
     downloadUrl: "",
-    isDemo: true,
+    isDemo: false,
+  },
+  {
+    id: "notice-hsc-admission-ongoing-2024",
+    slug: "hsc-class-xi-admission-ongoing-2024-25",
+    title:
+      "জরুরী বিজ্ঞপ্তি: একাদশ শ্রেণিতে (সেশন ২০২৪-২০২৫) ভর্তির কার্যক্রম এখন চলমান",
+    titleEn:
+      "Urgent Notice: Class XI (Session 2024-2025) Admission Now Ongoing",
+    category: "ভর্তি",
+    date: "2024-07-15",
+    deadline: "",
+    summary:
+      "জরুরী বিজ্ঞপ্তি: একাদশ শ্রেণিতে (সেশন ২০২৪-২০২৫) ভর্তির কার্যক্রম এখন চলমান — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Urgent Notice: Class XI (Session 2024-2025) Admission Now Ongoing — see the notice for details.",
+    body: "জরুরী বিজ্ঞপ্তি: একাদশ শ্রেণিতে (সেশন ২০২৪-২০২৫) ভর্তির কার্যক্রম এখন চলমান।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    bodyEn:
+      "Urgent Notice: Class XI (Session 2024-2025) Admission Now Ongoing.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+    downloadUrl: "",
+    isDemo: false,
+  },
+  {
+    id: "notice-hons-2nd-year-form-2024-07-11",
+    slug: "hons-2nd-year-exam-form-fillup-2023-july",
+    title: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে",
+    titleEn: "Honours 2nd Year Examination 2023 Form Fill-up",
+    category: "পরীক্ষা",
+    date: "2024-07-11",
+    deadline: "",
+    summary:
+      "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
+    summaryEn:
+      "Honours 2nd Year Examination 2023 Form Fill-up — see the notice for details.",
+    body: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    bodyEn:
+      "Honours 2nd Year Examination 2023 Form Fill-up.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+    downloadUrl: "",
+    isDemo: false,
   },
 ];
 
 const seedNews = [
   {
-    id: "news-demo-1",
-    slug: "demo-news-1",
-    title: "ডেমো সংবাদ ১: কলেজে নতুন শিক্ষাবর্ষ শুরু",
-    titleEn: "Demo News 1: New Academic Year Begins",
-    date: "2026-09-12",
-    summary: "এটি একটি ডেমো সংবাদ — আসল সংবাদ Admin Panel থেকে যোগ করুন।",
-    summaryEn: "This is demo news — add real news from the Admin Panel.",
-    body: "এটি ডেমো তথ্য। কলেজের আসল সংবাদ প্রকাশ হলে Admin Panel থেকে বসান।",
-    imageUrl: "/gallery/campus.svg",
-    isDemo: true,
+    id: "news-hsc-2024-admit-card",
+    slug: "hsc-2024-admit-card-distribution",
+    title:
+      "HSC ২০২৪ এর প্রবেশ পত্র বিতরণ ২৪/০৬/২০২৪ (বিজ্ঞান ও ব্যবসায়িক শিক্ষা) ও ২৫/০৬/২০২৪ (মানবিক)",
+    titleEn:
+      "HSC 2024 Admit Card Distribution on 24/06/2024 (Science & Business Studies) and 25/06/2024 (Humanities)",
+    date: "2024-06-24",
+    summary:
+      "HSC ২০২৪ এর প্রবেশ পত্র বিতরণ ২৪/০৬/২০২৪ (বিজ্ঞান ও ব্যবসায়িক শিক্ষা) ও ২৫/০৬/২০২৪ (মানবিক)।",
+    summaryEn:
+      "HSC 2024 Admit Card Distribution on 24/06/2024 (Science & Business Studies) and 25/06/2024 (Humanities).",
+    body: "HSC ২০২৪ এর প্রবেশ পত্র বিতরণ ২৪/০৬/২০২৪ (বিজ্ঞান ও ব্যবসায়িক শিক্ষা) ও ২৫/০৬/২০২৪ (মানবিক)।\\n\\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
+    imageUrl: "/images/pgcr/news-admit-card.jpg",
+    isDemo: false,
   },
   {
-    id: "news-demo-2",
-    slug: "demo-news-2",
-    title: "ডেমো সংবাদ ২: সাংস্কৃতিক অনুষ্ঠান",
-    titleEn: "Demo News 2: Cultural Programme",
-    date: "2026-09-01",
-    summary: "এটি একটি ডেমো সংবাদ।",
-    summaryEn: "This is demo news.",
-    body: "এটি ডেমো তথ্য। আসল সংবাদ Admin Panel থেকে বসান।",
-    imageUrl: "/gallery/students.svg",
-    isDemo: true,
+    id: "news-hons-release-slip-2024",
+    slug: "hons-1st-year-release-slip-admission-dates-2024",
+    title:
+      "স্নাতক (সম্মান) ১ম বর্ষে (২০২৩-২৪) প্রথম রিলিজ স্লিপের ভর্তির তারিখ (২৪/০৬/২০২৪ হতে ২৭/০৬/২০২৪)",
+    titleEn:
+      "Honours 1st Year (2023-24) First Release Slip Admission Dates (24/06/2024 to 27/06/2024)",
+    date: "2024-06-24",
+    summary:
+      "স্নাতক (সম্মান) ১ম বর্ষে (২০২৩-২৪) প্রথম রিলিজ স্লিপের ভর্তির তারিখ (২৪/০৬/২০২৪ হতে ২৭/০৬/২০২৪)।",
+    summaryEn:
+      "Honours 1st Year (2023-24) First Release Slip Admission Dates (24/06/2024 to 27/06/2024).",
+    body: "স্নাতক (সম্মান) ১ম বর্ষে (২০২৩-২৪) প্রথম রিলিজ স্লিপের ভর্তির তারিখ (২৪/০৬/২০২৪ হতে ২৭/০৬/২০২৪)।\\n\\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
+    imageUrl: "/images/pgcr/news-release-slip.jpg",
+    isDemo: false,
   },
   {
-    id: "news-demo-3",
-    slug: "demo-news-3",
-    title: "ডেমো সংবাদ ৩: ক্রীড়া প্রতিযোগিতা",
-    titleEn: "Demo News 3: Sports Competition",
-    date: "2026-08-22",
-    summary: "এটি একটি ডেমো সংবাদ।",
-    summaryEn: "This is demo news.",
-    body: "এটি ডেমো তথ্য। আসল সংবাদ Admin Panel থেকে বসান।",
-    imageUrl: "/gallery/library.svg",
-    isDemo: true,
-  },
-  {
-    id: "news-demo-4",
-    slug: "demo-news-4",
-    title: "ডেমো সংবাদ ৪: বিজ্ঞান মেলা",
-    titleEn: "Demo News 4: Science Fair",
-    date: "2026-08-10",
-    summary: "এটি একটি ডেমো সংবাদ।",
-    summaryEn: "This is demo news.",
-    body: "এটি ডেমো তথ্য। আসল সংবাদ Admin Panel থেকে বসান।",
-    imageUrl: "/gallery/culture.svg",
-    isDemo: true,
+    id: "news-eid-holiday-2024",
+    slug: "eid-ul-azha-holiday-2024",
+    title:
+      "১৩/০৬/২০২৪ হতে ২০/০৬/২০২৪ তারিখ পর্যন্ত পবিত্র ঈদুল আযহার ছুটি, ক্লাস শুরু ২৩/০৬/২০২৪",
+    titleEn:
+      "Eid-ul-Azha Holiday from 13/06/2024 to 20/06/2024, Classes Resume 23/06/2024",
+    date: "2024-06-13",
+    summary:
+      "১৩/০৬/২০২৪ হতে ২০/০৬/২০২৪ তারিখ পর্যন্ত পবিত্র ঈদুল আযহার ছুটি, ক্লাস শুরু ২৩/০৬/২০২৪।",
+    summaryEn:
+      "Eid-ul-Azha Holiday from 13/06/2024 to 20/06/2024, Classes Resume 23/06/2024.",
+    body: "১৩/০৬/২০২৪ হতে ২০/০৬/২০২৪ তারিখ পর্যন্ত পবিত্র ঈদুল আযহার ছুটি, ক্লাস শুরু ২৩/০৬/২০২৪।\\n\\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
+    imageUrl: "/images/pgcr/news-eid-holiday.jpg",
+    isDemo: false,
   },
 ];
 
-const BN_DIGITS = ["১", "২", "৩", "৪", "৫", "৬", "৭", "৮"];
-
-const seedTeachers = [
-  ...[
-    ["সহকারী অধ্যাপক", "Assistant Professor", "বাংলা", "Bangla"],
-    ["সহকারী অধ্যাপক", "Assistant Professor", "ইংরেজি", "English"],
-    ["প্রভাষক", "Lecturer", "গণিত", "Mathematics"],
-    ["প্রভাষক", "Lecturer", "পদার্থবিজ্ঞান", "Physics"],
-    ["প্রভাষক", "Lecturer", "রসায়ন", "Chemistry"],
-    ["প্রভাষক", "Lecturer", "হিসাববিজ্ঞান", "Accounting"],
-    ["প্রভাষক", "Lecturer", "তথ্য ও যোগাযোগ প্রযুক্তি", "ICT"],
-    ["প্রভাষক", "Lecturer", "ইতিহাস", "History"],
-  ].map(([designation, designationEn, department, departmentEn], i) => ({
-    id: `teacher-demo-${i + 1}`,
-    name: `ডেমো শিক্ষক ${BN_DIGITS[i]}`,
-    nameEn: `Demo Teacher ${i + 1}`,
-    designation,
-    designationEn,
-    department,
-    departmentEn,
-    email: "",
-    phone: "",
-    photoUrl: "",
-    type: "teacher",
-    isDemo: true,
-  })),
-  ...[
-    ["অফিস সহকারী", "Office Assistant", "অফিস", "Office"],
-    ["হিসাব সহকারী", "Accounts Assistant", "হিসাব শাখা", "Accounts"],
-    ["ল্যাব সহকারী", "Lab Assistant", "ল্যাবরেটরি", "Laboratory"],
-  ].map(([designation, designationEn, department, departmentEn], i) => ({
-    id: `staff-demo-${i + 1}`,
-    name: `ডেমো কর্মচারী ${BN_DIGITS[i]}`,
-    nameEn: `Demo Staff ${i + 1}`,
-    designation,
-    designationEn,
-    department,
-    departmentEn,
-    email: "",
-    phone: "",
-    photoUrl: "",
-    type: "staff",
-    isDemo: true,
-  })),
-];
+const seedTeachers = [];
 
 const seedDepartments = [
   {
     id: "dept-bangla",
     slug: "bangla",
-    name: "বাংলা বিভাগ",
-    nameEn: "Department of Bangla",
-    levels: ["HSC", "Degree"],
-    description: "ডেমো তথ্য — বিভাগের আসল বিবরণ Admin Panel থেকে বসান।",
+    name: "বাংলা",
+    nameEn: "Bangla",
+    levels: ["HSC", "Degree (Pass)", "Honours"],
+    description: "বাংলা বিভাগের বিস্তারিত তথ্য শীঘ্রই এই পৃষ্ঠায় যুক্ত হবে।",
     descriptionEn:
-      "Demo data — set the real department description from the Admin Panel.",
+      "Detailed information about the Bangla department will be added to this page soon.",
     subjects: ["বাংলা ১ম পত্র", "বাংলা ২য় পত্র"],
-    isDemo: true,
+    isDemo: false,
   },
   {
     id: "dept-english",
     slug: "english",
-    name: "ইংরেজি বিভাগ",
-    nameEn: "Department of English",
-    levels: ["HSC", "Degree"],
-    description: "ডেমো তথ্য — বিভাগের আসল বিবরণ Admin Panel থেকে বসান।",
+    name: "ইংরেজি",
+    nameEn: "English",
+    levels: ["HSC", "Degree (Pass)", "Honours"],
+    description: "ইংরেজি বিভাগের বিস্তারিত তথ্য শীঘ্রই এই পৃষ্ঠায় যুক্ত হবে।",
     descriptionEn:
-      "Demo data — set the real department description from the Admin Panel.",
+      "Detailed information about the English department will be added to this page soon.",
     subjects: ["English 1st Paper", "English 2nd Paper"],
-    isDemo: true,
-  },
-  {
-    id: "dept-mathematics",
-    slug: "mathematics",
-    name: "গণিত বিভাগ",
-    nameEn: "Department of Mathematics",
-    levels: ["HSC"],
-    description: "ডেমো তথ্য — বিভাগের আসল বিবরণ Admin Panel থেকে বসান।",
-    descriptionEn:
-      "Demo data — set the real department description from the Admin Panel.",
-    subjects: ["উচ্চতর গণিত ১ম পত্র", "উচ্চতর গণিত ২য় পত্র"],
-    isDemo: true,
-  },
-  {
-    id: "dept-physics",
-    slug: "physics",
-    name: "পদার্থবিজ্ঞান বিভাগ",
-    nameEn: "Department of Physics",
-    levels: ["HSC"],
-    description: "ডেমো তথ্য — বিভাগের আসল বিবরণ Admin Panel থেকে বসান।",
-    descriptionEn:
-      "Demo data — set the real department description from the Admin Panel.",
-    subjects: ["পদার্থবিজ্ঞান ১ম পত্র", "পদার্থবিজ্ঞান ২য় পত্র"],
-    isDemo: true,
-  },
-  {
-    id: "dept-chemistry",
-    slug: "chemistry",
-    name: "রসায়ন বিভাগ",
-    nameEn: "Department of Chemistry",
-    levels: ["HSC"],
-    description: "ডেমো তথ্য — বিভাগের আসল বিবরণ Admin Panel থেকে বসান।",
-    descriptionEn:
-      "Demo data — set the real department description from the Admin Panel.",
-    subjects: ["রসায়ন ১ম পত্র", "রসায়ন ২য় পত্র"],
-    isDemo: true,
+    isDemo: false,
   },
   {
     id: "dept-accounting",
     slug: "accounting",
-    name: "হিসাববিজ্ঞান বিভাগ",
-    nameEn: "Department of Accounting",
-    levels: ["HSC", "Degree"],
-    description: "ডেমো তথ্য — বিভাগের আসল বিবরণ Admin Panel থেকে বসান।",
+    name: "হিসাববিজ্ঞান",
+    nameEn: "Accounting",
+    levels: ["HSC", "Degree (Pass)", "Honours"],
+    description:
+      "হিসাববিজ্ঞান বিভাগের বিস্তারিত তথ্য শীঘ্রই এই পৃষ্ঠায় যুক্ত হবে।",
     descriptionEn:
-      "Demo data — set the real department description from the Admin Panel.",
+      "Detailed information about the Accounting department will be added to this page soon.",
     subjects: ["হিসাববিজ্ঞান ১ম পত্র", "হিসাববিজ্ঞান ২য় পত্র"],
-    isDemo: true,
+    isDemo: false,
+  },
+  {
+    id: "dept-management",
+    slug: "management",
+    name: "ব্যবস্থাপনা",
+    nameEn: "Management",
+    levels: ["HSC", "Degree (Pass)", "Honours"],
+    description:
+      "ব্যবস্থাপনা বিভাগের বিস্তারিত তথ্য শীঘ্রই এই পৃষ্ঠায় যুক্ত হবে।",
+    descriptionEn:
+      "Detailed information about the Management department will be added to this page soon.",
+    subjects: ["ব্যবস্থাপনা ১ম পত্র", "ব্যবস্থাপনা ২য় পত্র"],
+    isDemo: false,
+  },
+  {
+    id: "dept-political-science",
+    slug: "political-science",
+    name: "রাষ্ট্রবিজ্ঞান",
+    nameEn: "Political Science",
+    levels: ["HSC", "Degree (Pass)", "Honours"],
+    description:
+      "রাষ্ট্রবিজ্ঞান বিভাগের বিস্তারিত তথ্য শীঘ্রই এই পৃষ্ঠায় যুক্ত হবে।",
+    descriptionEn:
+      "Detailed information about the Political Science department will be added to this page soon.",
+    subjects: ["রাষ্ট্রবিজ্ঞান ১ম পত্র", "রাষ্ট্রবিজ্ঞান ২য় পত্র"],
+    isDemo: false,
+  },
+  {
+    id: "dept-social-work",
+    slug: "social-work",
+    name: "সমাজকর্ম",
+    nameEn: "Social Work",
+    levels: ["HSC", "Degree (Pass)", "Honours"],
+    description:
+      "সমাজকর্ম বিভাগের বিস্তারিত তথ্য শীঘ্রই এই পৃষ্ঠায় যুক্ত হবে।",
+    descriptionEn:
+      "Detailed information about the Social Work department will be added to this page soon.",
+    subjects: ["সমাজকর্ম ১ম পত্র", "সমাজকর্ম ২য় পত্র"],
+    isDemo: false,
   },
 ];
 
-const seedGallery = [1, 2, 3, 4, 5, 6].map((n) => ({
-  id: `gallery-demo-${n}`,
-  title: `ডেমো ছবি ${BN_DIGITS[n - 1]}`,
-  titleEn: `Demo Photo ${n}`,
-  category: "Demo",
-  imageUrl: `/gallery/${["campus", "students", "library", "culture", "sports", "graduation"][n - 1]}.svg`,
-  isDemo: true,
-}));
-
-const seedRoutines = [
-  ["রবিবার", "Sunday", "৯:০০ – ৯:৪৫", "বাংলা", "১০১"],
-  ["রবিবার", "Sunday", "৯:৪৫ – ১০:৩০", "ইংরেজি", "১০১"],
-  ["সোমবার", "Monday", "৯:০০ – ৯:৪৫", "গণিত", "১০২"],
-  ["সোমবার", "Monday", "৯:৪৫ – ১০:৩০", "পদার্থবিজ্ঞান", "১০২"],
-  ["মঙ্গলবার", "Tuesday", "৯:০০ – ৯:৪৫", "রসায়ন", "১০৩"],
-  ["মঙ্গলবার", "Tuesday", "৯:৪৫ – ১০:৩০", "ICT", "ল্যাব"],
-  ["বুধবার", "Wednesday", "৯:০০ – ৯:৪৫", "বাংলা", "১০১"],
-  ["বুধবার", "Wednesday", "৯:৪৫ – ১০:৩০", "হিসাববিজ্ঞান", "১০৪"],
-  ["বৃহস্পতিবার", "Thursday", "৯:০০ – ৯:৪৫", "ইংরেজি", "১০১"],
-  ["বৃহস্পতিবার", "Thursday", "৯:৪৫ – ১০:৩০", "গণিত", "১০২"],
-].map(([day, dayEn, time, subject, room], i) => ({
-  id: `routine-demo-${i + 1}`,
-  title: `ডেমো রুটিন: ${day} — ${subject}`,
-  titleEn: `Demo Routine: ${dayEn} — ${subject}`,
-  level: "HSC 1st Year",
-  group: "Science",
-  day,
-  time,
-  subject,
-  room,
-  isDemo: true,
-}));
-
-const seedForms = [
+const seedGallery = [
   {
-    id: "form-demo-admission",
-    title: "ডেমো: ভর্তি ফরম",
-    titleEn: "Demo: Admission Form",
-    category: "form",
-    level: "HSC",
-    date: "2026-09-17",
-    fileUrl: "/demo-file.txt",
-    description: "ডেমো ফাইল — আসল ফরম Admin Panel থেকে বসান।",
-    isDemo: true,
+    id: "gallery-campus",
+    title: "কলেজ ক্যাম্পাস",
+    titleEn: "College campus",
+    category: "ক্যাম্পাস",
+    imageUrl: "/images/pgcr/banner.jpg",
+    isDemo: false,
   },
   {
-    id: "form-demo-application",
-    title: "ডেমো: আবেদন ফরম",
-    titleEn: "Demo: Application Form",
-    category: "form",
-    level: "All",
-    date: "2026-09-01",
-    fileUrl: "/demo-file.txt",
-    description: "ডেমো ফাইল — আসল ফরম Admin Panel থেকে বসান।",
-    isDemo: true,
+    id: "gallery-principal",
+    title: "অধ্যক্ষ (ভারপ্রাপ্ত)",
+    titleEn: "Acting Principal",
+    category: "ক্যাম্পাস",
+    imageUrl: "/images/pgcr/principal.jpg",
+    isDemo: false,
   },
   {
-    id: "form-demo-syllabus",
-    title: "ডেমো: সিলেবাস",
-    titleEn: "Demo: Syllabus",
-    category: "syllabus",
-    level: "HSC",
-    date: "2026-08-25",
-    fileUrl: "/demo-file.txt",
-    description: "ডেমো ফাইল — আসল সিলেবাস Admin Panel থেকে বসান।",
-    isDemo: true,
-  },
-  {
-    id: "form-demo-calendar",
-    title: "ডেমো: একাডেমিক ক্যালেন্ডার",
-    titleEn: "Demo: Academic Calendar",
-    category: "calendar",
-    level: "All",
-    date: "2026-08-20",
-    fileUrl: "/demo-file.txt",
-    description: "ডেমো ফাইল — আসল ক্যালেন্ডার Admin Panel থেকে বসান।",
-    isDemo: true,
-  },
-  {
-    id: "form-demo-result",
-    title: "ডেমো: ফলাফল শিট",
-    titleEn: "Demo: Result Sheet",
-    category: "result",
-    level: "HSC",
-    date: "2026-08-15",
-    fileUrl: "/demo-file.txt",
-    description: "ডেমো ফাইল — আসল ফলাফল Admin Panel থেকে বসান।",
-    isDemo: true,
-  },
-  {
-    id: "form-demo-result-2",
-    title: "ডেমো: পরীক্ষার ফলাফল",
-    titleEn: "Demo: Exam Result",
-    category: "result",
-    level: "Degree",
-    date: "2026-08-10",
-    fileUrl: "/demo-file.txt",
-    description: "ডেমো ফাইল — আসল ফলাফল Admin Panel থেকে বসান।",
-    isDemo: true,
+    id: "gallery-chairman",
+    title: "সভাপতি, গভর্নিং বডি",
+    titleEn: "President, Governing Body",
+    category: "ক্যাম্পাস",
+    imageUrl: "/images/pgcr/chairman.jpeg",
+    isDemo: false,
   },
 ];
+
+const seedRoutines = [];
+
+const seedForms = [];
 
 const SEED = {
   notices: seedNotices,
@@ -523,6 +505,8 @@ const SETTINGS_FIELDS = [
   "officeHours",
   "facebookUrl",
   "youtubeUrl",
+  "video1Url",
+  "video2Url",
   "mapEmbedUrl",
   "principalName",
   "principalNameEn",
@@ -649,6 +633,28 @@ function stripMongoId(doc) {
   return rest;
 }
 
+// পুরনো placeholder (demo) row public site-এ কখনো যাবে না — database-এ
+// cleanup চালানোর আগ পর্যন্তও না।
+function isPlaceholder(item) {
+  if (!item) return true;
+  if (item.isDemo) return true;
+  const text = `${item.title || ""} ${item.titleEn || ""} ${item.name || ""}`;
+  return /ডেমো|\bdemo\b/i.test(text);
+}
+
+function cleanSettings(settings) {
+  const out = { ...seedSettings, ...settings };
+  for (const key of Object.keys(seedSettings)) {
+    if (typeof out[key] === "string" && /ডেমো|\bdemo\b/i.test(out[key])) {
+      out[key] = seedSettings[key];
+    }
+  }
+  if (!/[\u0980-\u09FF]/.test(out.presidentName || "")) {
+    out.presidentName = seedSettings.presidentName;
+  }
+  return out;
+}
+
 // ------------------------------------------------------------
 // Data layer — demo (in-memory) অথবা MongoDB
 // ------------------------------------------------------------
@@ -681,7 +687,7 @@ async function connectMongo() {
 async function seedMongoIfEmpty() {
   for (const name of COLLECTIONS) {
     const col = db.collection(name);
-    if ((await col.countDocuments()) === 0) {
+    if ((await col.countDocuments()) === 0 && SEED[name].length > 0) {
       await col.insertMany(clone(SEED[name]));
       console.log(`🌱 Seed বসানো হলো: ${name} (${SEED[name].length}টি)`);
     }
@@ -970,7 +976,10 @@ for (const collection of COLLECTIONS) {
   app.get(
     `/api/${collection}`,
     asyncHandler(async (req, res) => {
-      res.json({ items: await getAll(collection) });
+      const items = (await getAll(collection)).filter(
+        (item) => !isPlaceholder(item),
+      );
+      res.json({ items });
     }),
   );
 }
@@ -983,7 +992,8 @@ for (const collection of SLUG_COLLECTIONS) {
         collection,
         cleanString(req.params.slug, 200),
       );
-      if (!item) return res.status(404).json({ error: "Not found" });
+      if (!item || isPlaceholder(item))
+        return res.status(404).json({ error: "Not found" });
       res.json({ item });
     }),
   );
@@ -992,7 +1002,7 @@ for (const collection of SLUG_COLLECTIONS) {
 app.get(
   "/api/settings",
   asyncHandler(async (req, res) => {
-    res.json({ settings: await getSettings() });
+    res.json({ settings: cleanSettings(await getSettings()) });
   }),
 );
 
@@ -1010,13 +1020,15 @@ app.get(
       );
 
     const results = [];
-    const [notices, news, teachers, departments, forms] = await Promise.all([
-      getAll("notices"),
-      getAll("news"),
-      getAll("teachers"),
-      getAll("departments"),
-      getAll("forms"),
-    ]);
+    const [notices, news, teachers, departments, forms] = (
+      await Promise.all([
+        getAll("notices"),
+        getAll("news"),
+        getAll("teachers"),
+        getAll("departments"),
+        getAll("forms"),
+      ])
+    ).map((items) => items.filter((item) => !isPlaceholder(item)));
 
     for (const n of notices) {
       if (
@@ -1181,6 +1193,47 @@ app.put(
     }
     const settings = await updateSettings(patch);
     res.json({ settings });
+  }),
+);
+
+// One-time cleanup: পুরনো demo/placeholder data মুছে আসল seed বসানো।
+// Idempotent — বারবার চালালেও ক্ষতি নেই, আসল (admin-এর যোগ করা) data
+// ছোঁয়া হয় না। Admin-only।
+app.post(
+  "/api/admin/cleanup-demo",
+  requireAuth,
+  requireAdmin,
+  strictLimit,
+  asyncHandler(async (req, res) => {
+    const removed = {};
+    const added = {};
+    for (const collection of COLLECTIONS) {
+      const existing = await getAll(collection);
+      removed[collection] = 0;
+      for (const item of existing) {
+        if (isPlaceholder(item) && (await deleteItem(collection, item.id))) {
+          removed[collection] += 1;
+        }
+      }
+      const remaining = await getAll(collection);
+      const seen = new Set(remaining.map((item) => item.slug || item.id));
+      added[collection] = 0;
+      for (const seedItem of SEED[collection]) {
+        if (!seen.has(seedItem.slug || seedItem.id)) {
+          await insertItem(collection, clone(seedItem));
+          added[collection] += 1;
+        }
+      }
+    }
+    // Settings-এর পুরনো placeholder লেখা আসল মানে বদলে দেওয়া
+    const current = await getSettings();
+    const cleaned = cleanSettings(current);
+    const patch = {};
+    for (const key of Object.keys(seedSettings)) {
+      if (current[key] !== cleaned[key]) patch[key] = cleaned[key];
+    }
+    if (Object.keys(patch).length > 0) await updateSettings(patch);
+    res.json({ ok: true, removed, added, settingsFixed: Object.keys(patch) });
   }),
 );
 
