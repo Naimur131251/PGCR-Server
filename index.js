@@ -65,9 +65,9 @@ const seedNotices = [
       "HSC (2026-27 Session) Admission Notice — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "HSC (2026-27 Session) Admission Notice — see the notice for details.",
-    body: "HSC (2026-27 Session) Admission Notice।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "HSC (2026-27 Session) Admission Notice।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "HSC (2026-27 Session) Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "HSC (2026-27 Session) Admission Notice.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "/images/pgcr/notice-hsc-admission.jpeg",
     isDemo: false,
   },
@@ -83,9 +83,9 @@ const seedNotices = [
       "স্নাতক (সম্মান) ১ম বর্ষের ২য় রিলিজ স্লিপের ভর্তির নোটিশ — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Honours 1st Year 2nd Release Slip Admission Notice — see the notice for details.",
-    body: "স্নাতক (সম্মান) ১ম বর্ষের ২য় রিলিজ স্লিপের ভর্তির নোটিশ।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "স্নাতক (সম্মান) ১ম বর্ষের ২য় রিলিজ স্লিপের ভর্তির নোটিশ।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Honours 1st Year 2nd Release Slip Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Honours 1st Year 2nd Release Slip Admission Notice.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "/images/pgcr/notice-hons-release.jpeg",
     isDemo: false,
   },
@@ -101,9 +101,9 @@ const seedNotices = [
       "স্নাতক (সম্মান) ১ম বর্ষ (২০২৫-২০২৬ শিক্ষাবর্ষের) ভর্তির নোটিশ — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Honours 1st Year (2025-2026 Session) Admission Notice — see the notice for details.",
-    body: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৫-২০২৬ শিক্ষাবর্ষের) ভর্তির নোটিশ।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৫-২০২৬ শিক্ষাবর্ষের) ভর্তির নোটিশ।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Honours 1st Year (2025-2026 Session) Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Honours 1st Year (2025-2026 Session) Admission Notice.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "/images/pgcr/notice-hons-admission.jpeg",
     isDemo: false,
   },
@@ -121,9 +121,9 @@ const seedNotices = [
       "স্নাতক (সম্মান) ১ম বর্ষ (২০২৪-২০২৫ শিক্ষাবর্ষের) ২য় রিলিজ স্লিপের ভর্তির নোটিশ — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Honours 1st Year (2024-2025 Session) 2nd Release Slip Admission Notice — see the notice for details.",
-    body: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৪-২০২৫ শিক্ষাবর্ষের) ২য় রিলিজ স্লিপের ভর্তির নোটিশ।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "স্নাতক (সম্মান) ১ম বর্ষ (২০২৪-২০২৫ শিক্ষাবর্ষের) ২য় রিলিজ স্লিপের ভর্তির নোটিশ।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Honours 1st Year (2024-2025 Session) 2nd Release Slip Admission Notice.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Honours 1st Year (2024-2025 Session) 2nd Release Slip Admission Notice.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -141,9 +141,9 @@ const seedNotices = [
       "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে শিক্ষার্থী ভর্তির সময়সীমা বৃদ্ধি প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Admission Notice: HSC (2024-2025) Class XI Online Admission Deadline Extended — see the notice for details.",
-    body: "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে শিক্ষার্থী ভর্তির সময়সীমা বৃদ্ধি প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে শিক্ষার্থী ভর্তির সময়সীমা বৃদ্ধি প্রসঙ্গে।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Admission Notice: HSC (2024-2025) Class XI Online Admission Deadline Extended.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Admission Notice: HSC (2024-2025) Class XI Online Admission Deadline Extended.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -159,9 +159,9 @@ const seedNotices = [
       "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Honours 2nd Year Examination 2023 Form Fill-up — see the notice for details.",
-    body: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Honours 2nd Year Examination 2023 Form Fill-up.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Honours 2nd Year Examination 2023 Form Fill-up.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -178,9 +178,9 @@ const seedNotices = [
       "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তির সময় বৃদ্ধি প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Admission Notice: HSC (2024-2025) Admission Time Extended — see the notice for details.",
-    body: "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তির সময় বৃদ্ধি প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "ভর্তি বিজ্ঞপ্তি: উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তির সময় বৃদ্ধি প্রসঙ্গে।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Admission Notice: HSC (2024-2025) Admission Time Extended.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Admission Notice: HSC (2024-2025) Admission Time Extended.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -197,9 +197,9 @@ const seedNotices = [
       "উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তি সংক্রান্ত বিস্তারিত তথ্য — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "HSC (2024-2025) Admission Details — see the notice for details.",
-    body: "উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তি সংক্রান্ত বিস্তারিত তথ্য।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "উচ্চ মাধ্যমিক (২০২৪-২০২৫) শিক্ষাবর্ষে ভর্তি সংক্রান্ত বিস্তারিত তথ্য।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "HSC (2024-2025) Admission Details.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "HSC (2024-2025) Admission Details.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -217,9 +217,9 @@ const seedNotices = [
       "জরুরী বিজ্ঞপ্তি: একাদশ শ্রেণিতে (সেশন ২০২৪-২০২৫) ভর্তির কার্যক্রম এখন চলমান — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Urgent Notice: Class XI (Session 2024-2025) Admission Now Ongoing — see the notice for details.",
-    body: "জরুরী বিজ্ঞপ্তি: একাদশ শ্রেণিতে (সেশন ২০২৪-২০২৫) ভর্তির কার্যক্রম এখন চলমান।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "জরুরী বিজ্ঞপ্তি: একাদশ শ্রেণিতে (সেশন ২০২৪-২০২৫) ভর্তির কার্যক্রম এখন চলমান।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Urgent Notice: Class XI (Session 2024-2025) Admission Now Ongoing.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Urgent Notice: Class XI (Session 2024-2025) Admission Now Ongoing.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -235,9 +235,9 @@ const seedNotices = [
       "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে — বিস্তারিত জানতে বিজ্ঞপ্তিটি দেখুন।",
     summaryEn:
       "Honours 2nd Year Examination 2023 Form Fill-up — see the notice for details.",
-    body: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে।\\n\\nবিস্তারিত তথ্য, প্রয়োজনীয় কাগজপত্র ও সময়সূচি জানতে শিক্ষার্থী পোর্টাল (easycollegemate.com/ecmbcr) অথবা কলেজের নোটিশ বোর্ড দেখুন। প্রয়োজনে কলেজ অফিসে যোগাযোগ করুন।",
+    body: "২০২৩ সালের স্নাতক (সম্মান) ২য় বর্ষ পরীক্ষার ফরম পূরণ প্রসঙ্গে।\n\nকারা প্রযোজ্য: সংশ্লিষ্ট শিক্ষার্থী/অভিভাবক। করণীয়: শিক্ষার্থী পোর্টালে (easycollegemate.com/ecmbcr) লগইন করে আবেদন/ফরম পূরণ/ফি সংক্রান্ত কাজ সম্পন্ন করুন এবং প্রয়োজনীয় কাগজপত্র সঙ্গে রাখুন। সময়সূচি ও ফি-এর পরিমাণ পোর্টাল ও কলেজ নোটিশ বোর্ডে দেওয়া আছে — শেষ তারিখের আগেই কাজ শেষ করুন। কোনো সমস্যা হলে কলেজ অফিসে (ডাকঘর: বোয়ালিয়া, রাজশাহী-৬০০০) যোগাযোগ করুন।",
     bodyEn:
-      "Honours 2nd Year Examination 2023 Form Fill-up.\\n\\nFor details, required documents and schedule, please see the student portal (easycollegemate.com/ecmbcr) or the college notice board. Please contact the college office if needed.",
+      "Honours 2nd Year Examination 2023 Form Fill-up.\n\nWho it applies to: the concerned students/guardians. What to do: log in to the student portal (easycollegemate.com/ecmbcr) to complete admission/form fill-up/fee tasks and keep the required documents ready. Schedule and fee amounts are given on the portal and the college notice board — finish before the deadline. For any problem, contact the college office (Post: Boalia, Rajshahi-6000).",
     downloadUrl: "",
     isDemo: false,
   },
@@ -256,7 +256,7 @@ const seedNews = [
       "HSC ২০২৪ এর প্রবেশ পত্র বিতরণ ২৪/০৬/২০২৪ (বিজ্ঞান ও ব্যবসায়িক শিক্ষা) ও ২৫/০৬/২০২৪ (মানবিক)।",
     summaryEn:
       "HSC 2024 Admit Card Distribution on 24/06/2024 (Science & Business Studies) and 25/06/2024 (Humanities).",
-    body: "HSC ২০২৪ এর প্রবেশ পত্র বিতরণ ২৪/০৬/২০২৪ (বিজ্ঞান ও ব্যবসায়িক শিক্ষা) ও ২৫/০৬/২০২৪ (মানবিক)।\\n\\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
+    body: "HSC ২০২৪ এর প্রবেশ পত্র বিতরণ ২৪/০৬/২০২৪ (বিজ্ঞান ও ব্যবসায়িক শিক্ষা) ও ২৫/০৬/২০২৪ (মানবিক)।\n\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
     imageUrl: "/images/pgcr/news-admit-card.jpg",
     isDemo: false,
   },
@@ -272,7 +272,7 @@ const seedNews = [
       "স্নাতক (সম্মান) ১ম বর্ষে (২০২৩-২৪) প্রথম রিলিজ স্লিপের ভর্তির তারিখ (২৪/০৬/২০২৪ হতে ২৭/০৬/২০২৪)।",
     summaryEn:
       "Honours 1st Year (2023-24) First Release Slip Admission Dates (24/06/2024 to 27/06/2024).",
-    body: "স্নাতক (সম্মান) ১ম বর্ষে (২০২৩-২৪) প্রথম রিলিজ স্লিপের ভর্তির তারিখ (২৪/০৬/২০২৪ হতে ২৭/০৬/২০২৪)।\\n\\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
+    body: "স্নাতক (সম্মান) ১ম বর্ষে (২০২৩-২৪) প্রথম রিলিজ স্লিপের ভর্তির তারিখ (২৪/০৬/২০২৪ হতে ২৭/০৬/২০২৪)।\n\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
     imageUrl: "/images/pgcr/news-release-slip.jpg",
     isDemo: false,
   },
@@ -288,7 +288,7 @@ const seedNews = [
       "১৩/০৬/২০২৪ হতে ২০/০৬/২০২৪ তারিখ পর্যন্ত পবিত্র ঈদুল আযহার ছুটি, ক্লাস শুরু ২৩/০৬/২০২৪।",
     summaryEn:
       "Eid-ul-Azha Holiday from 13/06/2024 to 20/06/2024, Classes Resume 23/06/2024.",
-    body: "১৩/০৬/২০২৪ হতে ২০/০৬/২০২৪ তারিখ পর্যন্ত পবিত্র ঈদুল আযহার ছুটি, ক্লাস শুরু ২৩/০৬/২০২৪।\\n\\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
+    body: "১৩/০৬/২০২৪ হতে ২০/০৬/২০২৪ তারিখ পর্যন্ত পবিত্র ঈদুল আযহার ছুটি, ক্লাস শুরু ২৩/০৬/২০২৪।\n\nবিস্তারিত তথ্যের জন্য কলেজের নোটিশ বোর্ড দেখুন অথবা কলেজ অফিসে যোগাযোগ করুন।",
     imageUrl: "/images/pgcr/news-eid-holiday.jpg",
     isDemo: false,
   },
@@ -404,7 +404,48 @@ const seedGallery = [
 
 const seedRoutines = [];
 
-const seedForms = [];
+// Official form sources only — no invented college documents.
+const seedForms = [
+  {
+    id: "form-student-portal",
+    title: "ভর্তি / ফরম পূরণ / ফি — শিক্ষার্থী পোর্টাল",
+    titleEn: "Admission / Form Fill-up / Fees — Student Portal",
+    category: "form",
+    fileUrl: "https://easycollegemate.com/ecmbcr/",
+    description:
+      "ভর্তি আবেদন, পরীক্ষার ফরম পূরণ, ফি পরিশোধ, ফলাফল ও প্রবেশপত্র — সব এক পোর্টালে।",
+    isDemo: false,
+  },
+  {
+    id: "form-bangladesh-forms",
+    title: "বাংলাদেশ ফরম (সরকারি ফরম)",
+    titleEn: "Bangladesh Forms (Government Forms)",
+    category: "form",
+    fileUrl: "https://forms.gov.bd",
+    description:
+      "বাংলাদেশ সরকারের বিভিন্ন দপ্তরের অফিসিয়াল ফরম ডাউনলোডের সরকারি পোর্টাল।",
+    isDemo: false,
+  },
+  {
+    id: "form-emis-dshe",
+    title: "EMIS | DSHE (মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর)",
+    titleEn: "EMIS | DSHE (Directorate of Secondary and Higher Education)",
+    category: "form",
+    fileUrl: "https://emis.gov.bd",
+    description:
+      "মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের শিক্ষা ব্যবস্থাপনা তথ্য ব্যবস্থা (EMIS)।",
+    isDemo: false,
+  },
+  {
+    id: "form-bangladesh-gov",
+    title: "বাংলাদেশ জাতীয় তথ্য বাতায়ন",
+    titleEn: "Bangladesh National Portal",
+    category: "form",
+    fileUrl: "https://bangladesh.gov.bd",
+    description: "সরকারি সেবা, ফরম ও তথ্যের জাতীয় পোর্টাল।",
+    isDemo: false,
+  },
+];
 
 const SEED = {
   notices: seedNotices,
